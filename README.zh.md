@@ -3,7 +3,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Templates](https://img.shields.io/badge/templates-119-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
+[![Templates](https://img.shields.io/badge/templates-120-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
 
 [![精选 AI Agent 模板](assets/banner-zh.png)](#templates)
 
@@ -31,6 +31,7 @@
 
 ## 最近收录
 
+- [InkOS](#inkos) · 2026-12-15
 - [AiToEarn](#aitoearn) · 2026-12-11
 - [Onlook](#onlook) · 2026-12-11
 - [Page Agent](#page-agent) · 2026-12-10
@@ -38,7 +39,6 @@
 - [Horizon](#horizon) · 2026-12-04
 - [Postiz](#postiz) · 2026-12-04
 - [NanoClaw](#nanoclaw) · 2026-12-03
-- [Toonflow](#toonflow) · 2026-12-03
 
 <a id="templates"></a>
 
@@ -56,7 +56,7 @@
 - [浏览器 Agent](#浏览器-agent) (4)
 - [语音](#语音) (2)
 - [视频与媒体](#视频与媒体) (6)
-- [设计与办公](#设计与办公) (4)
+- [设计与办公](#设计与办公) (5)
 - [团队工作区](#团队工作区) (6)
 - [模型网关](#模型网关) (2)
 - [金融与交易](#金融与交易) (3)
@@ -704,6 +704,14 @@ Agent 视频制作系统，通过技能与知识文件把编程助手变成视�
 ### next-ai-draw-io
 
 AI 绘图应用与 MCP 服务器，可通过对话在 Web 和桌面上创建、编辑 draw.io 流程图与架构图，基于 [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)。
+
+---
+
+### InkOS
+
+故事创作 AI Agent 工作台，覆盖长篇与短篇小说、剧本、互动影游和长文翻译，提供 Studio 网页界面、TUI 和 CLI，基于 [Narcooo/inkos](https://github.com/Narcooo/inkos)。
+
+上游许可证为 AGPL-3.0。
 
 ---
 

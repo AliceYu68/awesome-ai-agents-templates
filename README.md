@@ -3,7 +3,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)](https://github.com/VectoreeAI/awesome-ai-agents-templates/stargazers)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Templates](https://img.shields.io/badge/templates-119-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
+[![Templates](https://img.shields.io/badge/templates-120-blue)](https://github.com/VectoreeAI/awesome-ai-agents-templates#templates)
 
 [![Awesome AI Agent Templates](assets/banner-en.png)](#templates)
 
@@ -31,6 +31,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 ## Recently Added
 
+- [InkOS](#inkos) · 2026-12-15
 - [AiToEarn](#aitoearn) · 2026-12-11
 - [Onlook](#onlook) · 2026-12-11
 - [Page Agent](#page-agent) · 2026-12-10
@@ -38,7 +39,6 @@ The full rules, card format, and categories are in [contributing.md](contributin
 - [Horizon](#horizon) · 2026-12-04
 - [Postiz](#postiz) · 2026-12-04
 - [NanoClaw](#nanoclaw) · 2026-12-03
-- [Toonflow](#toonflow) · 2026-12-03
 
 <a id="templates"></a>
 
@@ -56,7 +56,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 - [Browser Agents](#browser-agents) (4)
 - [Voice](#voice) (2)
 - [Video and Media](#video-and-media) (6)
-- [Design and Office](#design-and-office) (4)
+- [Design and Office](#design-and-office) (5)
 - [Team Workspaces](#team-workspaces) (6)
 - [Model Gateways](#model-gateways) (2)
 - [Finance and Trading](#finance-and-trading) (3)
@@ -704,6 +704,14 @@ Open-source AI Office suite for Word, Excel, PowerPoint, and PDF, with a built-i
 ### next-ai-draw-io
 
 AI diagramming app and MCP server that creates and edits draw.io flowcharts and architecture diagrams through chat on web and desktop based on [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io).
+
+---
+
+### InkOS
+
+Story creation AI agent workbench for long-form and short fiction, scripts, interactive film and games, and long-document translation, with a Studio web interface, TUI, and CLI based on [Narcooo/inkos](https://github.com/Narcooo/inkos).
+
+Upstream license is AGPL-3.0.
 
 ---
 
