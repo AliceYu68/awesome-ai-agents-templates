@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: OWL
+category: General Agents
+repo: camel-ai/owl
+description:
+  en: Multi-agent framework built on CAMEL-AI that coordinates agents with web search, browser automation, document parsing, and code execution to carry out real-world tasks
+  zh: 基于 CAMEL-AI 的多 Agent 框架，协调具备网页搜索、浏览器自动化、文档解析和代码执行能力的 Agent，执行真实世界任务
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates

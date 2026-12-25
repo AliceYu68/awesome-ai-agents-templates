@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: ai-job-search
+category: Career
+repo: ai-job-search-dev/ai-job-search
+description:
+  en: Job-search workflow built on Claude Code that sets up a profile, scrapes and ranks postings, tailors a CV and cover letter, prepares interviews, and tracks outcomes
+  zh: 基于 Claude Code 的求职流程，可建立个人资料、抓取并筛选职位、改写简历与求职信、准备面试，并跟踪申请结果
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates

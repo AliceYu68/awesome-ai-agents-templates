@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-135-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-138-blue)](#templates)
 
 English | [中文](README.zh.md)
 
-Choose from **135 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
+Choose from **138 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
 
 [Choose a tool](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added) · [Picks](#picks) · [Vectoree](#start)
 
@@ -84,9 +84,9 @@ Star this repository to keep the examples and tool comparisons handy.
 
 ## Recently Added
 
+- 2026-12-25 · [ai-job-search](#ai-job-search) · [NOCA](#noca) · [OWL](#owl)
 - 2026-12-24 · [OpenJarvis](#openjarvis)
-- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos) · [Mem0](#mem0)
-- 2026-12-17 · [Docling](#docling)
+- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti)
 
 <a id="templates"></a>
 
@@ -107,7 +107,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 - [Coding Agents](#coding-agents) (21)
 - [Coding Agent Workspaces](#coding-agent-workspaces) (5)
-- [Desktop Cowork](#desktop-cowork) (10)
+- [Desktop Cowork](#desktop-cowork) (11)
 - [Personal Assistants](#personal-assistants) (15)
 - [Chat and Web UI](#chat-and-web-ui) (8)
 - [Agent Platforms](#agent-platforms) (10)
@@ -123,9 +123,9 @@ The full rules, card format, and categories are in [contributing.md](contributin
 - [Finance and Trading](#finance-and-trading) (3)
 - [Education](#education) (3)
 - [Security](#security) (1)
-- [Career](#career) (1)
+- [Career](#career) (2)
 - [Social and Scheduling](#social-and-scheduling) (2)
-- [General Agents](#general-agents) (3)
+- [General Agents](#general-agents) (4)
 - [Getting Started](#getting-started) (1)
 
 ## Coding Agents
@@ -351,6 +351,12 @@ Open-source computer-use agent and desktop app for macOS, Windows, and Linux tha
 ### Freefall
 
 Voice and screen desktop agent for macOS, with Windows and Linux previews, that streams voice and screen input to control apps using cloud or local models based on [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall). <sub>★ 42,508</sub>
+
+---
+
+### NOCA
+
+Experimental computer-use agent and CLI from NVIDIA that runs a task on an isolated target machine across desktop apps, browsers, and terminals, while the agent itself runs in an OpenShell sandbox based on [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA).
 
 ---
 
@@ -992,6 +998,12 @@ Open-source job search agent that scans listings, scores jobs against a resume, 
 
 ---
 
+### ai-job-search
+
+Job-search workflow built on Claude Code that sets up a profile, scrapes and ranks postings, tailors a CV and cover letter, prepares interviews, and tracks outcomes based on [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search).
+
+---
+
 ## Social and Scheduling
 
 ### Postiz
@@ -1027,6 +1039,12 @@ General-purpose Manus-style agent that can be started locally based on [Foundati
 Fully local Manus alternative that thinks, browses the web and writes code without cloud APIs based on [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek). <sub>★ 27,766</sub>
 
 Upstream license is GPL-3.0.
+
+---
+
+### OWL
+
+Multi-agent framework built on CAMEL-AI that coordinates agents with web search, browser automation, document parsing, and code execution to carry out real-world tasks based on [camel-ai/owl](https://github.com/camel-ai/owl).
 
 ---
 

@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-135-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-138-blue)](#templates)
 
 [English](README.md) | 中文
 
-这里有 **135 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
+这里有 **138 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
 [同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
 
@@ -84,9 +84,9 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 最近收录
 
+- 2026-12-25 · [ai-job-search](#ai-job-search) · [NOCA](#noca) · [OWL](#owl)
 - 2026-12-24 · [OpenJarvis](#openjarvis)
-- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos) · [Mem0](#mem0)
-- 2026-12-17 · [Docling](#docling)
+- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti)
 
 <a id="templates"></a>
 
@@ -107,7 +107,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 - [编程 Agent](#编程-agent) (21)
 - [编程 Agent 工作台](#编程-agent-工作台) (5)
-- [桌面协作](#桌面协作) (10)
+- [桌面协作](#桌面协作) (11)
 - [个人助手](#个人助手) (15)
 - [对话与 Web 界面](#对话与-web-界面) (8)
 - [Agent 平台](#agent-平台) (10)
@@ -123,9 +123,9 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 - [金融与交易](#金融与交易) (3)
 - [教育](#教育) (3)
 - [安全](#安全) (1)
-- [职业](#职业) (1)
+- [职业](#职业) (2)
 - [社交与排期](#社交与排期) (2)
-- [通用 Agent](#通用-agent) (3)
+- [通用 Agent](#通用-agent) (4)
 - [入门](#入门) (1)
 
 ## 编程 Agent
@@ -351,6 +351,12 @@ CopilotKit 的可自托管 AI 同事工作区，提供桌面安装包与 Kuberne
 ### Freefall
 
 语音加屏幕操控桌面 Agent，支持 macOS（含 Windows 和 Linux 预览版），通过实时语音与屏幕流操控应用，可接入云端或本地模型，基于 [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)。 <sub>★ 42,508</sub>
+
+---
+
+### NOCA
+
+NVIDIA 推出的实验性桌面操控 Agent 与 CLI，在隔离的目标机器上跨桌面应用、浏览器和终端执行任务，Agent 本身运行在 OpenShell 沙盒中，基于 [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)。
 
 ---
 
@@ -992,6 +998,12 @@ YC Labs 面向团队的多人 Agent 框架，基于 [yc-software/qm](https://git
 
 ---
 
+### ai-job-search
+
+基于 Claude Code 的求职流程，可建立个人资料、抓取并筛选职位、改写简历与求职信、准备面试，并跟踪申请结果，基于 [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search)。
+
+---
+
 ## 社交与排期
 
 ### Postiz
@@ -1027,6 +1039,12 @@ AI 内容营销 Agent，可生成视频与图文内容，排期并发布到国�
 完全本地的 Manus 替代方案，无需云端 API 即可思考、浏览网页并编写代码，基于 [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek)。 <sub>★ 27,766</sub>
 
 上游许可证为 GPL-3.0。
+
+---
+
+### OWL
+
+基于 CAMEL-AI 的多 Agent 框架，协调具备网页搜索、浏览器自动化、文档解析和代码执行能力的 Agent，执行真实世界任务，基于 [camel-ai/owl](https://github.com/camel-ai/owl)。
 
 ---
 

@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: NOCA
+category: Desktop Cowork
+repo: NVIDIA/NOCA
+description:
+  en: Experimental computer-use agent and CLI from NVIDIA that runs a task on an isolated target machine across desktop apps, browsers, and terminals, while the agent itself runs in an OpenShell sandbox
+  zh: NVIDIA 推出的实验性桌面操控 Agent 与 CLI，在隔离的目标机器上跨桌面应用、浏览器和终端执行任务，Agent 本身运行在 OpenShell 沙盒中
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates
