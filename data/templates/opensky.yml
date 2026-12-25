@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Opensky
+category: Desktop Cowork
+repo: saadkamal/opensky
+description:
+  en: Desktop agent for macOS, Windows, and Linux that takes voice or text instructions and opens apps, clicks, scrolls, and types, using a ChatGPT sign-in, your own API key, or local models
+  zh: 面向 macOS、Windows 和 Linux 的桌面 Agent，接受语音或文字指令，可打开应用、点击、滚动和输入，支持登录 ChatGPT、使用自己的 API key 或本地模型
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates

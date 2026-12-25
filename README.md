@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-135-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-138-blue)](#templates)
 
 English | [中文](README.zh.md)
 
-Choose from **135 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
+Choose from **138 AI projects across 22 categories**. Compare tools by task, then try 4 prompts with worked answers. No installation needed for the examples.
 
 [Choose a tool](#tasks) · [All categories](#templates) · [Weekly gains](#weekly) · [New arrivals](#recently-added) · [Picks](#picks) · [Vectoree](#start)
 
@@ -84,9 +84,9 @@ Star this repository to keep the examples and tool comparisons handy.
 
 ## Recently Added
 
+- 2026-12-25 · [ArcReel](#arcreel) · [Ekko Studio](#ekko-studio) · [Opensky](#opensky)
 - 2026-12-24 · [OpenJarvis](#openjarvis)
-- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos) · [Mem0](#mem0)
-- 2026-12-17 · [Docling](#docling)
+- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti)
 
 <a id="templates"></a>
 
@@ -107,7 +107,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 
 - [Coding Agents](#coding-agents) (21)
 - [Coding Agent Workspaces](#coding-agent-workspaces) (5)
-- [Desktop Cowork](#desktop-cowork) (10)
+- [Desktop Cowork](#desktop-cowork) (12)
 - [Personal Assistants](#personal-assistants) (15)
 - [Chat and Web UI](#chat-and-web-ui) (8)
 - [Agent Platforms](#agent-platforms) (10)
@@ -116,7 +116,7 @@ The full rules, card format, and categories are in [contributing.md](contributin
 - [Research and Briefing](#research-and-briefing) (4)
 - [Browser Agents](#browser-agents) (4)
 - [Voice](#voice) (5)
-- [Video and Media](#video-and-media) (6)
+- [Video and Media](#video-and-media) (7)
 - [Design and Office](#design-and-office) (7)
 - [Team Workspaces](#team-workspaces) (6)
 - [Model Gateways](#model-gateways) (2)
@@ -348,9 +348,21 @@ Open-source computer-use agent and desktop app for macOS, Windows, and Linux tha
 
 ---
 
+### Ekko Studio
+
+Local-first workspace for desktop and the web that runs Ekko Agent, Hermes Agent, Claude Code, Codex, and other coding agents, with group chat and visual workflows based on [EKKOLearnAI/ekko-studio](https://github.com/EKKOLearnAI/ekko-studio).
+
+---
+
 ### Freefall
 
 Voice and screen desktop agent for macOS, with Windows and Linux previews, that streams voice and screen input to control apps using cloud or local models based on [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall). <sub>★ 42,508</sub>
+
+---
+
+### Opensky
+
+Desktop agent for macOS, Windows, and Linux that takes voice or text instructions and opens apps, clicks, scrolls, and types, using a ChatGPT sign-in, your own API key, or local models based on [saadkamal/opensky](https://github.com/saadkamal/opensky).
 
 ---
 
@@ -829,6 +841,14 @@ Local-first open-source OpusClip alternative that turns long videos or livestrea
 ### Toonflow
 
 Open-source AI short-drama and motion-comic studio with an infinite canvas, storyboarding, image and video generation, and a canvas AI assistant, that you can run locally or with Docker based on [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app). <sub>★ 25,185</sub>
+
+---
+
+### ArcReel
+
+Agent-driven AI video workspace that turns a novel, screenplay, product assets, or a short idea into narration, drama, or ad videos, with storyboards, a multi-track timeline, and export to MP4 or Jianying drafts based on [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel).
+
+Upstream license is AGPL-3.0.
 
 ---
 

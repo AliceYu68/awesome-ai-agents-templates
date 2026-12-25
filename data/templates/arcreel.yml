@@ -1,0 +1,16 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: ArcReel
+category: Video and Media
+repo: ArcReel/ArcReel
+description:
+  en: Agent-driven AI video workspace that turns a novel, screenplay, product assets, or a short idea into narration, drama, or ad videos, with storyboards, a multi-track timeline, and export to MP4 or Jianying drafts
+  zh: Agent 驱动的 AI 视频创作工作台，把小说、剧本、商品素材或一句灵感做成解说、短剧或广告视频，包含分镜和多轨时间线，并可导出 MP4 或剪映草稿
+license_line:
+  en: Upstream license is AGPL-3.0.
+  zh: 上游许可证为 AGPL-3.0。
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates

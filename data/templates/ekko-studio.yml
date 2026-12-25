@@ -1,0 +1,13 @@
+# Edit this file, then run: python3 scripts/generate_readmes.py
+name: Ekko Studio
+category: Desktop Cowork
+repo: EKKOLearnAI/ekko-studio
+description:
+  en: Local-first workspace for desktop and the web that runs Ekko Agent, Hermes Agent, Claude Code, Codex, and other coding agents, with group chat and visual workflows
+  zh: 本地优先的桌面与网页工作区，可运行 Ekko Agent、Hermes Agent、Claude Code、Codex 及其他编程 Agent，并支持群聊和可视化工作流
+tags:
+- AI
+vectoree:
+  en: Model access through Vectoree has not been verified for this community project.
+  zh: 此社区项目尚未验证通过 Vectoree 调用模型的流程。
+get_started: https://vectoree.ai/dashboard/templates

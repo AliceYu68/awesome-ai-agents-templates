@@ -3,11 +3,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Prompt examples](https://img.shields.io/badge/examples-4-green)](#examples)
 [![License: MIT](https://img.shields.io/github/license/VectoreeAI/awesome-ai-agents-templates)](https://github.com/VectoreeAI/awesome-ai-agents-templates/blob/main/LICENSE)
-[![Projects](https://img.shields.io/badge/projects-135-blue)](#templates)
+[![Projects](https://img.shields.io/badge/projects-138-blue)](#templates)
 
 [English](README.md) | 中文
 
-这里有 **135 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
+这里有 **138 个 AI 项目，分为 22 类**。先按任务选工具，再用 4 道附答案的样题试效果。样题可以直接复制到对话框里，无需安装项目。
 
 [同类工具怎么选](#tasks) · [全部分类](#templates) · [本周增长](#weekly) · [最近收录](#最近收录) · [编辑精选](#picks) · [Vectoree](#start)
 
@@ -84,9 +84,9 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 ## 最近收录
 
+- 2026-12-25 · [ArcReel](#arcreel) · [Ekko Studio](#ekko-studio) · [Opensky](#opensky)
 - 2026-12-24 · [OpenJarvis](#openjarvis)
-- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti) · [InkOS](#inkos) · [Mem0](#mem0)
-- 2026-12-17 · [Docling](#docling)
+- 2026-12-18 · [Agent S](#agent-s) · [Cognee](#cognee) · [Freefall](#freefall) · [Graphiti](#graphiti)
 
 <a id="templates"></a>
 
@@ -107,7 +107,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 
 - [编程 Agent](#编程-agent) (21)
 - [编程 Agent 工作台](#编程-agent-工作台) (5)
-- [桌面协作](#桌面协作) (10)
+- [桌面协作](#桌面协作) (12)
 - [个人助手](#个人助手) (15)
 - [对话与 Web 界面](#对话与-web-界面) (8)
 - [Agent 平台](#agent-平台) (10)
@@ -116,7 +116,7 @@ B：每人每月 12 美元，按月付款，每月均可取消。
 - [研究与简报](#研究与简报) (4)
 - [浏览器 Agent](#浏览器-agent) (4)
 - [语音](#语音) (5)
-- [视频与媒体](#视频与媒体) (6)
+- [视频与媒体](#视频与媒体) (7)
 - [设计与办公](#设计与办公) (7)
 - [团队工作区](#团队工作区) (6)
 - [模型网关](#模型网关) (2)
@@ -348,9 +348,21 @@ CopilotKit 的可自托管 AI 同事工作区，提供桌面安装包与 Kuberne
 
 ---
 
+### Ekko Studio
+
+本地优先的桌面与网页工作区，可运行 Ekko Agent、Hermes Agent、Claude Code、Codex 及其他编程 Agent，并支持群聊和可视化工作流，基于 [EKKOLearnAI/ekko-studio](https://github.com/EKKOLearnAI/ekko-studio)。
+
+---
+
 ### Freefall
 
 语音加屏幕操控桌面 Agent，支持 macOS（含 Windows 和 Linux 预览版），通过实时语音与屏幕流操控应用，可接入云端或本地模型，基于 [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)。 <sub>★ 42,508</sub>
+
+---
+
+### Opensky
+
+面向 macOS、Windows 和 Linux 的桌面 Agent，接受语音或文字指令，可打开应用、点击、滚动和输入，支持登录 ChatGPT、使用自己的 API key 或本地模型，基于 [saadkamal/opensky](https://github.com/saadkamal/opensky)。
 
 ---
 
@@ -829,6 +841,14 @@ Agent 视频制作系统，通过技能与知识文件把编程助手变成视�
 ### Toonflow
 
 开源 AI 短剧与动态漫画工作室，带有无限画布、分镜、图像与视频生成，以及画布 AI 助手，可在本地或用 Docker 运行，基于 [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app)。 <sub>★ 25,185</sub>
+
+---
+
+### ArcReel
+
+Agent 驱动的 AI 视频创作工作台，把小说、剧本、商品素材或一句灵感做成解说、短剧或广告视频，包含分镜和多轨时间线，并可导出 MP4 或剪映草稿，基于 [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel)。
+
+上游许可证为 AGPL-3.0。
 
 ---
 
